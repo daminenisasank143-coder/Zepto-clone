@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zepto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .zepto-logo {
+            color: #7a1cff;
+            font-weight: bold;
+            font-size: 32px;
+        }
+
+        .search-box {
+            border-radius: 12px;
+        }
+
+        .category-bar {
+            font-size: 18px;
+        }
+
+        .active-cart {
+            color: #7a1cff;
+            border-bottom: 2px solid #7a1cff;
+            padding-bottom: 6px;
+        }
+
+        .category-scroll {
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+
+        .category-scroll::-webkit-scrollbar {
+            display: none;
+        }
+
+        .category-card img {
+            width: 120px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .promo-img {
+            width: 100%;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar bg-white border-bottom py-3 px-3 px-lg-5">
+        <div class="container-fluid">
+
+            <!-- DESKTOP VIEW -->
+            <div class="d-none d-lg-flex align-items-center gap-4 w-100">
+                <span class="zepto-logo">zepto</span>
+
+                <button class="btn btn-light dropdown-toggle">
+                    Select Location
+                </button>
+
+                <div class="flex-grow-1">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white border-end-0">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </span>
+                        <input type="text" class="form-control border-start-0 search-box" placeholder="Search for...">
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="small">Login</div>
+                </div>
+
+                <div class="text-center">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <div class="small">Cart</div>
+                </div>
+            </div>
+
+            <!-- MOBILE VIEW -->
+            <div class="d-flex d-lg-none flex-column gap-2 w-100">
+
+                <!-- Top Row -->
+                <div class="d-flex justify-content-between align-items-center">
+                    <span class="zepto-logo">zepto</span>
+
+                    <div class="d-flex gap-3">
+                        <i class="fa-solid fa-user fs-5"></i>
+                        <i class="fa-solid fa-cart-shopping fs-5"></i>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <input type="text" class="form-control search-box" placeholder="Search for...">
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="bg-white border-bottom">
+        <div class="container-fluid px-3 px-lg-5">
+            <div class="d-flex gap-4 p-3 category-bar text-secondary overflow-auto  text-nowrap category-scroll">
+
+                <div class="active-cart">
+                    <i class="fa-solid fa-bag-shopping me-2"></i>All
+                </div>
+
+                <div><i class="fa-solid fa-mug-saucer me-2"></i>Cafe</div>
+                <div><i class="fa-solid fa-house me-2"></i>Home</div>
+                <div><i class="fa-solid fa-gamepad me-2"></i>Toys</div>
+                <div><i class="fa-solid fa-carrot me-2"></i>Fresh</div>
+                <div><i class="fa-solid fa-headphones me-2"></i>Electronics</div>
+                <div><i class="fa-solid fa-mobile-screen me-2"></i>Mobiles</div>
+                <div><i class="fa-solid fa-heart me-2"></i>Beauty</div>
+                <div><i class="fa-solid fa-shirt me-2"></i>Fashion</div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid px-3 px-lg-5 my-4">
+        <div class="d-flex gap-3 category-scroll">
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/38047553-95f3-47c6-a1ff-4794e1227d3a.png ">
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/474e6e58-1894-4378-86f1-168cc7266d1a.png">
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/dc4a299d-521f-4a64-8205-c5ba8e1d13e3.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/1237afd6-40bf-4942-a266-25f23025e86c.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/8d4d3977-5197-49d9-9867-8a670524e48b.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/ab241d87-da5b-4830-b38f-1a6cd30d0d41.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/3b0ce887-3b38-4450-b7da-9da0ad8b799d.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/031c2a24-d40f-4272-8c71-8a566252495e.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/f078a8dc-a9b6-41a6-9c6f-721d4892b8ee.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/db346f5e-644f-426a-85af-92d707e086ac.png">
+
+            </div>
+
+            <div class="category-card">
+                <img src="https://cdn.zeptonow.com/production/cms/category/366e5b7d-2028-4935-b9f1-75bfa085c3d7.png">
+
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid px-3 px-lg-5 my-5">
+        <div class="row g-4">
+
+            <div class="col-lg-6">
+                <img src="https://cdn.zeptonow.com/production/tr:w-1280,ar-2496-1192,pr-true,f-auto,q-40/inventory/banner/fa17c2e0-1e2f-492f-bd27-744ead4621b8.png"
+                    class="img-fluid promo-img" alt="Zepto Promo">
+            </div>
+
+            <div class="col-lg-6">
+                <img src="./Screenshot 2025-12-26 211555.png" class="img-fluid promo-img" alt="Zepto Promo">
+            </div>
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>
